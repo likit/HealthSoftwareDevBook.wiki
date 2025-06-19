@@ -1,8 +1,10 @@
 # Replit
 
-## Database
+## Tutorials
 
-[Tutorial](https://docs.replit.com/cloud-services/storage-and-databases/sql-database)
+[Coding 101](https://docs.replit.com/tutorials/vibe-coding-101)
+
+[Database](https://docs.replit.com/cloud-services/storage-and-databases/sql-database)
 
 # Leanpub
 
